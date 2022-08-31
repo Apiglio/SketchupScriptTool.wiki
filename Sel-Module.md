@@ -10,6 +10,12 @@ Sel模块用于按照一定的条件增减选区内的图元，或者对选区�
 
 ## 方法 Methods
 
+### 数据对接 Variables Assign
+
++ Sel#to_a 返回选区图元，相当于Sketchup::Selection#to_a方法，作为一种便捷的简写。
+
++ Sel#<< 将数组中的图元归并到选区中。
+
 ### 基本迭代器 Basic Iterator
 
 相比于以下直接使用selection的each方法，基本迭代器包括一些更专门性的迭代方法。
