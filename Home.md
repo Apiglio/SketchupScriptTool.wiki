@@ -4,4 +4,4 @@ Welcome to the SketchupScriptTool wiki!
 
 + Mov Module
 + Sca Module
-+ [Sel Module](https://github.com/Apiglio/SketchupScriptTool/wiki/Sel-Module)
++ [Sel Module](Sel-Module)
