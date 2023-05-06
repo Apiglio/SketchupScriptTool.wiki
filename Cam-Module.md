@@ -15,12 +15,13 @@ Cam模块通过修改相机位置和改变视图，进行图像导出或增强�
 
 ### 简易视图工具 Rough View Tool
 
-+ Cam#vworld 缩放至显示所有图元，可以简写为Cam.vw。
-+ Cam#vsel 缩放至显示所有选中的图元，可以简写为Cam.vs。
-+ Cam#vactive 缩放至显示当前路径下的所有图元，可以简写为Cam.va。
++ Cam#vworld() 缩放至显示所有图元，可以简写为Cam.vw。
++ Cam#vsel() 缩放至显示所有选中的图元，可以简写为Cam.vs。
++ Cam#vactive() 缩放至显示当前路径下的所有图元，可以简写为Cam.va。
 
 ### 视图平移工具 Pan Tool
 
+平行视图的平移与拼接导出，使用案例参考[此文](https://mp.weixin.qq.com/s?__biz=MzI2ODM0NDEzNQ==&mid=2247485168&idx=1&sn=b2e036b932a8c30459b012d897fa3a4a&chksm=eaf048d8dd87c1ceb9f8c09601774f67542043abac1b5db597e7a72be376d8bf75919664ccd5&token=1447410203&lang=zh_CN#rd)。
 + Cam::Pan#do_pan(orie,step=1) 向特定方向平移一个或特定长宽的画幅，仅平行投影时可用。参数orie为"l","r","u","d"四个字符，参数step规定平移几个画幅。
 + Cam::Pan#l() 向左平移一个屏幕，仅平行投影时可用。
 + Cam::Pan#r() 向右平移一个屏幕，仅平行投影时可用。
